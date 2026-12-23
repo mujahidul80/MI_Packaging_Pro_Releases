@@ -137,31 +137,33 @@ try {
     $readyDir = Join-Path $env:APPDATA ("Adobe\CEP\MIP-staging-" + [guid]::NewGuid().ToString("N"))
     Copy-Item -LiteralPath $signedStaging -Destination $readyDir -Recurse -Force
 
-    $backupDir = $null
-    if (Test-Path -LiteralPath $destDir) {
-        $item = Get-Item -LiteralPath $destDir
-        if ($item.Attributes -band [IO.FileAttributes]::ReparsePoint) {
-            throw "Existing folder '$destDir' is a symlink/junction. Please remove or move it manually."
+    # Remove any previous installed versions & old backup folders cleanly before placing the new build
+    $oldBackupRoot = Join-Path $env:APPDATA "MI-Packaging-Backups"
+    if (Test-Path -LiteralPath $oldBackupRoot) {
+        Remove-Item -LiteralPath $oldBackupRoot -Recurse -Force -ErrorAction SilentlyContinue
+    }
+    Get-ChildItem -LiteralPath $cepRoot -Directory -ErrorAction SilentlyContinue | Where-Object {
+        $_.Name -eq "com.mipackaging.pro" -or $_.Name -like "MI_Packaging_Pro*" -or $_.Name -like "com.mipackaging.*"
+    } | ForEach-Object {
+        if ($_.Attributes -band [IO.FileAttributes]::ReparsePoint) {
+            throw "Existing folder '$($_.FullName)' is a symlink/junction. Please remove it manually."
         }
-        $backupRoot = Join-Path $env:APPDATA "MI-Packaging-Backups"
-        [void][IO.Directory]::CreateDirectory($backupRoot)
-        $backupDir = Join-Path $backupRoot ("MIPackagingPro-" + (Get-Date -Format "yyyyMMdd-HHmmss"))
-        [IO.Directory]::Move($destDir, $backupDir)
-        Write-Host "[*] Backed up previous panel to: $backupDir" -ForegroundColor Gray
+        Write-Host "[*] Removing previous extension: $($_.FullName)" -ForegroundColor Yellow
+        try {
+            Remove-Item -LiteralPath $_.FullName -Recurse -Force -ErrorAction Stop
+        } catch {
+            throw "Could not remove old extension ($($_.Exception.Message)). Please close Adobe Illustrator first and re-run."
+        }
     }
 
-    try {
-        [IO.Directory]::Move($readyDir, $destDir)
-    } catch {
-        if ($backupDir -and -not (Test-Path -LiteralPath $destDir)) {
-            [IO.Directory]::Move($backupDir, $destDir)
-        }
-        throw
-    }
-    Write-Host "[+] CEP Extension installed: $destDir" -ForegroundColor Green
+    [IO.Directory]::Move($readyDir, $destDir)
+    Write-Host "[+] Clean CEP Extension installed: $destDir" -ForegroundColor Green
 
-    # 6. Install standalone JSX scripts to Documents\Adobe Scripts\MI Packaging Pro
+    # 6. Replace standalone JSX scripts in Documents\Adobe Scripts\MI Packaging Pro (keeps .mip_* user data intact)
     $docsScripts = Join-Path ([Environment]::GetFolderPath('MyDocuments')) "Adobe Scripts\MI Packaging Pro"
+    if (Test-Path -LiteralPath $docsScripts) {
+        Remove-Item -LiteralPath $docsScripts -Recurse -Force -ErrorAction SilentlyContinue
+    }
     [void][IO.Directory]::CreateDirectory($docsScripts)
     $jsxFiles = @("MI-Packaging-Pro.jsx")
     foreach ($jf in $jsxFiles) {
