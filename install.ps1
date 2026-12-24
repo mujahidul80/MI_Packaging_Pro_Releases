@@ -17,7 +17,7 @@ $ErrorActionPreference = 'Stop'
 
 try { Clear-Host } catch {}
 Write-Host "==========================================================" -ForegroundColor Cyan
-Write-Host "   MI Packaging Pro 5.0 - 1-Click Installer (Windows)     " -ForegroundColor Cyan
+Write-Host "   MI Packaging Pro 5.1 - 1-Click Installer (Windows)     " -ForegroundColor Cyan
 Write-Host "==========================================================" -ForegroundColor Cyan
 Write-Host ""
 
@@ -167,7 +167,7 @@ try {
 
     Write-Host ""
     Write-Host "==========================================================" -ForegroundColor Green
-    Write-Host " [SUCCESS] MI Packaging Pro 5.0 installed successfully!   " -ForegroundColor Green
+    Write-Host " [SUCCESS] MI Packaging Pro 5.1 installed successfully!   " -ForegroundColor Green
     Write-Host "==========================================================" -ForegroundColor Green
     Write-Host ""
     Write-Host "Next Steps:" -ForegroundColor Yellow
