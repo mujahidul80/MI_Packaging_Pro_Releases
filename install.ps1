@@ -159,59 +159,10 @@ try {
     [IO.Directory]::Move($readyDir, $destDir)
     Write-Host "[+] Clean CEP Extension installed: $destDir" -ForegroundColor Green
 
-    # 6. Replace standalone JSX scripts in Documents\Adobe Scripts\MI Packaging Pro (keeps .mip_* user data intact)
-    $docsScripts = Join-Path ([Environment]::GetFolderPath('MyDocuments')) "Adobe Scripts\MI Packaging Pro"
-    if (Test-Path -LiteralPath $docsScripts) {
-        Remove-Item -LiteralPath $docsScripts -Recurse -Force -ErrorAction SilentlyContinue
-    }
-    [void][IO.Directory]::CreateDirectory($docsScripts)
-    $jsxFiles = @("MI-Packaging-Pro.jsx")
-    foreach ($jf in $jsxFiles) {
-        $srcFile = Join-Path $sourceRoot $jf
-        if (Test-Path -LiteralPath $srcFile) {
-            Copy-Item -LiteralPath $srcFile -Destination (Join-Path $docsScripts $jf) -Force
-        }
-    }
-    Write-Host "[+] Standalone scripts saved: $docsScripts" -ForegroundColor Green
-
-    # 7. Detect Adobe Illustrator installations & install scripts if writable (Admin)
-    $searchRoots = @(
-        "C:\Program Files\Adobe",
-        (Join-Path ${env:ProgramFiles} "Adobe"),
-        "C:\Program Files (x86)\Adobe",
-        "D:\Program Files\Adobe"
-    ) | Select-Object -Unique
-
-    $detectedVersions = @()
-    $scriptTargets = @()
-    foreach ($root in $searchRoots) {
-        if (Test-Path -LiteralPath $root) {
-            $aiDirs = Get-ChildItem -LiteralPath $root -Directory -ErrorAction SilentlyContinue | Where-Object { $_.Name -like "*Illustrator*" }
-            foreach ($ai in $aiDirs) {
-                $detectedVersions += $ai.Name
-                $presetsDir = Join-Path $ai.FullName "Presets"
-                if (Test-Path -LiteralPath $presetsDir) {
-                    $scriptsDirs = Get-ChildItem -LiteralPath $presetsDir -Directory -Recurse -Filter "Scripts" -ErrorAction SilentlyContinue
-                    foreach ($sd in $scriptsDirs) { $scriptTargets += $sd.FullName }
-                }
-            }
-        }
-    }
-
-    if ($detectedVersions.Count -gt 0) {
-        Write-Host "[*] Detected Illustrator: $($detectedVersions -join ', ')" -ForegroundColor Cyan
-        $isAdmin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
-        if ($isAdmin) {
-            foreach ($st in ($scriptTargets | Select-Object -Unique)) {
-                foreach ($jf in $jsxFiles) {
-                    $srcFile = Join-Path $sourceRoot $jf
-                    if (Test-Path -LiteralPath $srcFile) {
-                        Copy-Item -LiteralPath $srcFile -Destination (Join-Path $st $jf) -Force -ErrorAction SilentlyContinue
-                    }
-                }
-                Write-Host "    [+] Scripts copied to: $st" -ForegroundColor Gray
-            }
-        }
+    # Remove any old standalone script folder if present from earlier versions (keeps .mip_* license/settings)
+    $oldDocsScripts = Join-Path ([Environment]::GetFolderPath('MyDocuments')) "Adobe Scripts\MI Packaging Pro"
+    if (Test-Path -LiteralPath $oldDocsScripts) {
+        Remove-Item -LiteralPath $oldDocsScripts -Recurse -Force -ErrorAction SilentlyContinue
     }
 
     Write-Host ""
@@ -223,8 +174,6 @@ try {
     Write-Host "  1. Restart Adobe Illustrator (any version 2019-2026+)." -ForegroundColor White
     Write-Host "  2. In Illustrator, open the Extension Panel:" -ForegroundColor White
     Write-Host "     Window > Extensions > MI Packaging Pro" -ForegroundColor Cyan
-    Write-Host "  3. Or run standalone script via:" -ForegroundColor White
-    Write-Host "     File > Scripts > Other Script... ($docsScripts)" -ForegroundColor Gray
     Write-Host ""
 } catch {
     Write-Host ""
