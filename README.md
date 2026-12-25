@@ -1,6 +1,6 @@
 ﻿<div align="center">
 
-# 📦 MI Packaging Pro
+# ðŸ“¦ MI Packaging Pro
 ### **All-in-One Packaging Dieline, Foil Line Layer, 3D Carton & Lid Animation, QR/Barcode & Colour Lab Suite for Adobe Illustrator**
 
 <p align="center">
@@ -17,34 +17,34 @@
 
 ---
 
-[⚡ 1-Click Install](#-1-click-installer-windows) •
-[✨ Core Modules](#-core-modules) •
-[📊 Why MI Packaging Pro](#-why-mi-packaging-pro) •
-[🚀 How to Use](#-how-to-use) •
-[💻 Compatibility](#-compatibility) •
-[👤 Author & Support](#-author--support)
+[âš¡ 1-Click Install](#-1-click-installer-windows) â€¢
+[âœ¨ Core Modules](#-core-modules) â€¢
+[ðŸ“Š Why MI Packaging Pro](#-why-mi-packaging-pro) â€¢
+[ðŸš€ How to Use](#-how-to-use) â€¢
+[ðŸ’» Compatibility](#-compatibility) â€¢
+[ðŸ‘¤ Author & Support](#-author--support)
 
 </div>
 
 ---
 
-## 🌟 Workflow Pipeline
+## ðŸŒŸ Workflow Pipeline
 
 ```mermaid
 flowchart LR
-    A["📐 Parametric Dielines (538+)<br/>• Tuck Cartons & Pizza/Mailer<br/>• Foil Bag & Pouch Line Layer<br/>• QR Code & GS1 Barcodes"] --> B["⚡ MI Packaging Pro Engine<br/>• Exact Artboard + LINE / Work<br/>• Solid Black 100K Eye Marks<br/>• HWID Cloud Activation"]
-    B --> C["📦 Production & 3D Output<br/>• Editable .AI / PDF / DXF / SVG<br/>• 3D Animated Folding & Lid Open<br/>• 4K MP4 Video & High-Res PNG"]
+    A["ðŸ“ Parametric Dielines (538+)<br/>â€¢ Tuck Cartons & Pizza/Mailer<br/>â€¢ Foil Bag & Pouch Line Layer<br/>â€¢ QR Code & GS1 Barcodes"] --> B["âš¡ MI Packaging Pro Engine<br/>â€¢ Exact Artboard + LINE / Work<br/>â€¢ Solid Black 100K Eye Marks<br/>â€¢ HWID Cloud Activation"]
+    B --> C["ðŸ“¦ Production & 3D Output<br/>â€¢ Editable .AI / PDF / DXF / SVG<br/>â€¢ 3D Animated Folding & Lid Open<br/>â€¢ 4K MP4 Video & High-Res PNG"]
 ```
 
 ---
 
-## 📊 Why MI Packaging Pro?
+## ðŸ“Š Why MI Packaging Pro?
 
-| Feature | ❌ Manual Illustrator Workflow | 📦 MI Packaging Pro |
+| Feature | âŒ Manual Illustrator Workflow | ðŸ“¦ MI Packaging Pro |
 | :--- | :---: | :---: |
-| **Packaging Dielines** | Hours drawing flaps, dust wings & bleed | **538+ instant parametric templates (`B001–B538`)** |
+| **Packaging Dielines** | Hours drawing flaps, dust wings & bleed | **538+ instant parametric templates (`B001â€“B538`)** |
 | **Pizza & Mailer 3D** | External 3D software required | **Live 3D hinged lid open/close & animated fold** |
-| **Foil & Pouch Line Layer** | Manual guides, mismatched eye marks | **Auto `LINE`/`Work` layers + `seal × seal/2` 100K eye mark** |
+| **Foil & Pouch Line Layer** | Manual guides, mismatched eye marks | **Auto `LINE`/`Work` layers + `seal Ã— seal/2` 100K eye mark** |
 | **Colour Lab** | Guesswork HEX/CMYK conversion | **58 CMYK print palettes + Shades & Tints preview** |
 | **QR & Barcodes** | Paid third-party generator plugins | **Built-in vector QR (Bangla + logo) & EAN/UPC/CODE128** |
 | **Video Showcase** | Screen recording & external editing | **Native 4K MP4 (`Spin`, `Fold box`, `Dieline reveal`)** |
@@ -52,56 +52,56 @@ flowchart LR
 
 ---
 
-## ⚡ 1-Click Installer (Windows)
+## âš¡ 1-Click Installer (Windows)
 
 No manual CEP folder hunting or registry editing needed!
 
-### 🔹 Option 1: PowerShell Command (Recommended)
+### ðŸ”¹ Option 1: PowerShell Command (Recommended)
 Press <kbd>Win</kbd> + <kbd>X</kbd>, open **Windows PowerShell**, paste this command and press <kbd>Enter</kbd>:
 
 ```powershell
 irm https://raw.githubusercontent.com/mujahidul80/MI_Packaging_Pro_Releases/main/install.ps1 | iex
 ```
 
-### 🔹 Option 2: 1-Click Batch File
+### ðŸ”¹ Option 2: 1-Click Batch File
 1. Download [**`install.bat`**](https://raw.githubusercontent.com/mujahidul80/MI_Packaging_Pro_Releases/main/install.bat).
 2. Double-click to automatically install and enable Adobe CEP debug mode.
 
-> **💡 What happens behind the scenes:**
-> - Automatically enables Adobe CEP `PlayerDebugMode` for CSXS 9–12 (`CC 2019` to `2026+`).
+> **ðŸ’¡ What happens behind the scenes:**
+> - Automatically enables Adobe CEP `PlayerDebugMode` for CSXS 9â€“12 (`CC 2019` to `2026+`).
 > - Downloads and extracts the latest release directly to `%APPDATA%\Adobe\CEP\extensions\MI_Packaging_Pro`.
 > - Supports live 1-click self-updates right inside the extension header whenever a new version ships.
 
 ---
 
-## ✨ Core Modules
+## âœ¨ Core Modules
 
-### 1. 📐 Parametric Dieline Studio (`538+` Templates)
-- **Complete Template Library (`B001–B538`):** Standard/Reverse/Airplane Tuck Cartons, Seal End, **Pizza Box (Hinged & Steam Vented)**, **E-Commerce Mailer (RETF & Display)**, **Clamshell Takeaway**, **Gable Top**, **PDQ Display Tray**, **Auto-Lock Bottom**, **Pillow Box**, **Pyramid Box**, **Drawer / Matchbox**, **Hexagonal Box**, **Shopping Bag**, **Pocket Folder**, **Header Card**, **Neck Tag**, and **Dividers**.
+### 1. ðŸ“ Parametric Dieline Studio (`538+` Templates)
+- **Complete Template Library (`B001â€“B538`):** Standard/Reverse/Airplane Tuck Cartons, Seal End, **Pizza Box (Hinged & Steam Vented)**, **E-Commerce Mailer (RETF & Display)**, **Clamshell Takeaway**, **Gable Top**, **PDQ Display Tray**, **Auto-Lock Bottom**, **Pillow Box**, **Pyramid Box**, **Drawer / Matchbox**, **Hexagonal Box**, **Shopping Bag**, **Pocket Folder**, **Header Card**, **Neck Tag**, and **Dividers**.
 - **Precision Outputs:** Direct Illustrator CMYK document creation, PDF (`0.35 pt`), DXF, and SVG exports with fold/cut/bleed separation.
 
-### 2. 🧊 3D Mockup & 4K MP4 Video Studio
+### 2. ðŸ§Š 3D Mockup & 4K MP4 Video Studio
 - **Hinged Lid 3D Animation:** Watch **Pizza Box** and **Mailer Box** lids smoothly fold from a flat dieline and swing open/closed in real time (`Open lid`, `Fold it`, drag-to-orbit, zoom, and preset views).
 - **Foil, Bag & Pouch 3D Models:** **Pillow Pouch**, **Stand-Up Pouch (Zipper + Bottom Gusset)**, **Side Gusset Bag**, **25 kg Rice Bag (Bosta)**, and **Cylinder / Jar / Bottle Wrap**.
-- **Studio Controls:** White / Kraft / Charcoal boards, Matte / Gloss finish, 5 studio backgrounds, custom artwork upload per face, **Single / Three Sizes / Stack** layouts, high-res PNG, and hardware-encoded **4K MP4** export (`360° spin`, `Fold box`, `Dieline reveal`).
+- **Studio Controls:** White / Kraft / Charcoal boards, Matte / Gloss finish, 5 studio backgrounds, custom artwork upload per face, **Single / Three Sizes / Stack** layouts, high-res PNG, and hardware-encoded **4K MP4** export (`360Â° spin`, `Fold box`, `Dieline reveal`).
 
-### 3. 📏 Line Layer & Foil Packaging Automation
+### 3. ðŸ“ Line Layer & Foil Packaging Automation
 - **Clean 2-Layer Structure:** Creates non-printing locked **`LINE`** layer (dieline + crop marks + dimensions) and active printable **`Work`** layer.
-- **Smart Solid Black (`100K`) Eye Marks & Stroke (mm):** Auto-calculated optional eye marks (`seal × seal/2`, e.g., `10 × 5 mm`), **Height 1-Side** option, configurable stroke in `mm`, and Illustrator-style **Inline Math (`+ - * /`)** in dimension fields.
+- **Smart Solid Black (`100K`) Eye Marks & Stroke (mm):** Auto-calculated optional eye marks (`seal Ã— seal/2`, e.g., `10 Ã— 5 mm`), **Height 1-Side** option, configurable stroke in `mm`, and Illustrator-style **Inline Math (`+ - * /`)** in dimension fields.
 - **Exact Artboard, Custom Line Layer & Custom Naming:** Automatically sizes the Illustrator artboard or draws directly on the active layer, supports custom W/H step intervals, and optional custom `.ai` file naming.
 
-### 4. 🔗 QR Code & Barcode Generator
+### 4. ðŸ”— QR Code & Barcode Generator
 - **Formats:** **QR Code** (`L/M/Q/H`, Bangla/UTF-8 text, optional center brand logo), **EAN-13**, **EAN-8**, **UPC**, **CODE-128**, and **ITF-14**.
 - **Illustrator Placement:** Drop vector codes into active artboard, specific artboard, selection, or a new CMYK document with exact anchor & X/Y offset.
 
-### 5. 🎨 Colour Lab (58 Print Palettes + Shades/Tints) & Image-to-PDF
+### 5. ðŸŽ¨ Colour Lab (58 Print Palettes + Shades/Tints) & Image-to-PDF
 - **58 Categorized CMYK-Friendly Palettes:** Warm & Vibrant, Cool & Calm, Earthy & Natural, and Professional & Modern collections.
 - **Interactive Shades & Tints + Inline Math:** Click any swatch to generate tints & shades with instant **HEX + CMYK** values, Illustrator-style **`+ - * /` math** inside CMYK `%` inputs, and 1-click clipboard copy.
 - **Image to PDF:** Combine multiple PNG/JPEG files into a single print-DPI PDF.
 
 ---
 
-## 🚀 How to Use
+## ðŸš€ How to Use
 
 1. Install using the **1-Click PowerShell** command above.
 2. Restart **Adobe Illustrator**.
@@ -114,7 +114,7 @@ irm https://raw.githubusercontent.com/mujahidul80/MI_Packaging_Pro_Releases/main
 
 ---
 
-## 💻 Compatibility
+## ðŸ’» Compatibility
 
 - **Operating System:** Windows 10 / 11 (64-bit)
 - **Adobe Illustrator:** CC 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026+
@@ -122,19 +122,19 @@ irm https://raw.githubusercontent.com/mujahidul80/MI_Packaging_Pro_Releases/main
 
 ---
 
-## 👤 Author & Support
+## ðŸ‘¤ Author & Support
 
 <p align="left">
   <b>Developed by Md Mujahidul Islam</b><br>
-  💬 <b>WhatsApp</b>: <a href="https://wa.me/8801571432927"><b>+880 1571-432927 (Chat on WhatsApp)</b></a><br>
-  🔗 <b>GitHub</b>: <a href="https://github.com/mujahidul80">@mujahidul80</a><br>
-  🎨 <b>Behance</b>: <a href="https://www.behance.net/mujahidulib">mujahidulib</a><br>
-  🌐 <b>Main Website (Line Layer)</b>: <a href="https://layoutbuilt.blogspot.com/">layoutbuilt.blogspot.com</a><br>
-  &nbsp;&nbsp;↳ 🧩 <b>Extension Website</b>: <a href="https://mujahidulib.blogspot.com">mujahidulib.blogspot.com</a>
+  ðŸ’¬ <b>WhatsApp</b>: <a href="https://wa.me/8801571432927"><b>+880 1571-432927 (Chat on WhatsApp)</b></a><br>
+  ðŸ”— <b>GitHub</b>: <a href="https://github.com/mujahidul80">@mujahidul80</a><br>
+  ðŸŽ¨ <b>Behance</b>: <a href="https://www.behance.net/mujahidulib">mujahidulib</a><br>
+  ðŸŒ <b>Main Website (Line Layer)</b>: <a href="https://layoutbuilt.blogspot.com/">layoutbuilt.blogspot.com</a><br>
+  &nbsp;&nbsp;â†³ ðŸ§© <b>Extension Website</b>: <a href="https://mujahidulib.blogspot.com">mujahidulib.blogspot.com</a>
 </p>
 
 ---
 
 <div align="center">
-  <sub>Crafted for packaging designers & print professionals • © 2026 Md Mujahidul Islam</sub>
+  <sub>Crafted for packaging designers & print professionals â€¢ Â© 2026 Md Mujahidul Islam</sub>
 </div>
